@@ -1,5 +1,8 @@
-# RND site
+# RND
 
-Marketing site for RND (getrnd.ai). Static HTML in public/, served by a Cloudflare Worker with static assets.
+One repo for RND (getrnd.ai): the marketing site and the app.
 
-Deploy: npx wrangler deploy
+| Folder | What it is |
+|---|---|
+| `site/` | Marketing site. Static HTML, served by a Cloudflare Worker with static assets. Deploy from `site/` with `npx wrangler deploy`. |
+| `app/` | The RND app (not started yet). |
