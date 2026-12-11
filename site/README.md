@@ -1,5 +1,19 @@
 # RND site
 
-Marketing site for RND (getrnd.ai). Static HTML in public/, served by a Cloudflare Worker with static assets.
+Marketing site for RND (getrnd.ai). It's static HTML in `public/`, served by the Cloudflare Worker `rnd-site` with static assets.
 
-Deploy: npx wrangler deploy
+## Deploys
+
+Cloudflare Workers Builds deploys straight from GitHub. Every push to `main` deploys the `rnd-site` Worker, and other branches get preview URLs. Nothing runs on anyone's PC.
+
+The Workers Builds settings are:
+
+| Setting | Value |
+|---|---|
+| Repository | antdotcode/rnd-app |
+| Production branch | main |
+| Root directory | site |
+| Build command | (none) |
+| Deploy command | npx wrangler deploy |
+
+To check the site locally, run `npx wrangler dev` from this folder.
