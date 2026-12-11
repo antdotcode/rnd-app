@@ -1,6 +1,6 @@
-# RND site
+# getRND site
 
-Marketing site for RND (getrnd.ai). It's static HTML in `public/`, served by the Cloudflare Worker `rnd-site` with static assets.
+Marketing site for getRND (getrnd.ai). It's static HTML in `public/`, served by the Cloudflare Worker `rnd-site` with static assets.
 
 ## Deploys
 
